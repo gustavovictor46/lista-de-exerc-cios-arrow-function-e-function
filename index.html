@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador de Cliques</title>
+</head>
+<body>
+
+  <h1>Contador de Cliques</h1>
+
+  <p>
+    Cliques: 
+    <span id="contador">0</span>
+  </p>
+
+  <button onclick="incrementar()">Clique aqui</button>
+
+  <script>
+    let cliques = 0;
+
+    function incrementar() {
+      cliques++;
+      document.getElementById("contador").innerText = cliques;
+    }
+  </script>
+
+</body>
+</html>
